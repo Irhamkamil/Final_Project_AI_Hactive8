@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini AI Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="app-header">
+        <div class="brand">
+          <!-- <span class="logo">⚡</span> -->
+          <div class="titling">
+            <h1>Gemini AI Chatbot</h1>
+            <p class="subtitle">Write. Ask. Build. Faster.</p>
+          </div>
+        </div>
+        <div class="toolbar">
+          <button id="new-chat" class="ghost" type="button">New</button>
+          <button id="clear-chat" class="ghost" type="button">Clear</button>
+          <button id="toggle-theme" class="ghost" type="button">Theme</button>
+        </div>
+      </header>
+
+      <div class="prompts">
+        <button class="chip" type="button">Ringkas teks</button>
+        <button class="chip" type="button">Buat copy WA</button>
+        <button class="chip" type="button">Jelaskan kode</button>
+        <button class="chip" type="button">Buat puisi</button>
+      </div>
+
+      <div id="chat-box" class="chat-box"></div>
+
+      <form id="chat-form">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Type your message..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
